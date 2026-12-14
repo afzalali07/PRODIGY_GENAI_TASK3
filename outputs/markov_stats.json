@@ -1,0 +1,81 @@
+{
+  "corpus_lines": 70,
+  "char_models": [
+    {
+      "mode": "char",
+      "order": 3,
+      "sequences": 70,
+      "unique_states": 1914,
+      "unique_targets": 31,
+      "total_transitions": 6349
+    },
+    {
+      "mode": "char",
+      "order": 5,
+      "sequences": 70,
+      "unique_states": 4698,
+      "unique_targets": 31,
+      "total_transitions": 6209
+    },
+    {
+      "mode": "char",
+      "order": 7,
+      "sequences": 70,
+      "unique_states": 5550,
+      "unique_targets": 31,
+      "total_transitions": 6069
+    }
+  ],
+  "word_models": [
+    {
+      "mode": "word",
+      "order": 1,
+      "sequences": 70,
+      "unique_states": 692,
+      "unique_targets": 692,
+      "total_transitions": 1052
+    },
+    {
+      "mode": "word",
+      "order": 2,
+      "sequences": 70,
+      "unique_states": 950,
+      "unique_targets": 692,
+      "total_transitions": 1052
+    },
+    {
+      "mode": "word",
+      "order": 3,
+      "sequences": 70,
+      "unique_states": 967,
+      "unique_targets": 692,
+      "total_transitions": 1052
+    }
+  ],
+  "markovify_samples": {
+    "observatory_state2": [
+      "Sunlight spills across the empty flats.",
+      "Lanterns along the quay.",
+      "Acoustic buoys at the perimeter log rhythmic clicks that echo softly across the slate courtyard at dawn, turning rain puddles into brief bronze mirrors.",
+      "Every lens remembers the warmth of the suns they gently pull."
+    ],
+    "cyberpunk_state2": [
+      "Courier bikes splash through iridescent puddles carrying solid-state drives across the bay, syncing clocks from pier to server rack.",
+      "Every machine learns rhythm from its operators notice the habit.",
+      "Every machine learns rhythm from its operators before its operators before its operators notice the habit.",
+      "Every machine learns rhythm from its operators before its operators before its operators before its operators before its operators before its operators notice the habit."
+    ],
+    "blended_observatory_cyberpunk": [
+      "Signal towers blink amber codes across the quiet valley floor.",
+      "Sunlight spills across the bridge.",
+      "Every lens remembers the warmth of the high observatory turns silently toward the northern horizon before midnight.",
+      "A pendulum clock inside the limestone ridge in violet.",
+      "Street musicians loop synth chords beside steam grates while delivery drones weave through the light of the workshop long after the skylight opens to winter darkness."
+    ],
+    "short_sentences_85chars": [
+      "Waterfalls inside the limestone ridge in violet.",
+      "Charts drawn in crisp monospace type.",
+      "Paper reels spin beside wooden rollers in the blue hour before sunrise."
+    ]
+  }
+}
